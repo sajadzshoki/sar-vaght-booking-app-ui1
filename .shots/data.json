@@ -1,0 +1,642 @@
+{
+ "city-tehran": [
+  {
+   "id": "aria-beauty",
+   "name": "سالن زیبایی آریا",
+   "cat": "barber",
+   "km": 1.6,
+   "r": 4.9,
+   "n": 386,
+   "pay": "deposit",
+   "dep": 30,
+   "st": "active",
+   "min": 650000,
+   "max": 2800000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "sport-life",
+   "name": "باشگاه اسپرت لایف",
+   "cat": "sport",
+   "km": 1.2,
+   "r": 4.7,
+   "n": 214,
+   "pay": "full",
+   "dep": 100,
+   "st": "active",
+   "min": 450000,
+   "max": 750000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "rosha-clinic",
+   "name": "کلینیک سلامت روشا",
+   "cat": "health",
+   "km": 2.3,
+   "r": 4.8,
+   "n": 164,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 1150000,
+   "max": 1400000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  },
+  {
+   "id": "pars-autoservice",
+   "name": "اتوسرویس تخصصی پارس",
+   "cat": "car",
+   "km": 4.1,
+   "r": 4.6,
+   "n": 92,
+   "pay": "deposit",
+   "dep": 20,
+   "st": "active",
+   "min": 950000,
+   "max": 1600000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "negin-barber",
+   "name": "آرایشگاه نگین",
+   "cat": "barber",
+   "km": 3.1,
+   "r": 4.8,
+   "n": 145,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 550000,
+   "max": 550000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  }
+ ],
+ "city-shiraz": [
+  {
+   "id": "shiraz-salon",
+   "name": "سالن زیبایی ارغوان",
+   "cat": "barber",
+   "km": 1.8,
+   "r": 4.8,
+   "n": 118,
+   "pay": "deposit",
+   "dep": 30,
+   "st": "active",
+   "min": 1500000,
+   "max": 1500000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-10",
+   "name": "یوگا مانا",
+   "cat": "sport",
+   "km": 1.2,
+   "r": 4.1,
+   "n": 72,
+   "pay": "full",
+   "dep": 100,
+   "st": "active",
+   "min": 1400000,
+   "max": 1400000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-22",
+   "name": "مجموعه ورزشی رویال",
+   "cat": "sport",
+   "km": 1.2,
+   "r": 4.4,
+   "n": 120,
+   "pay": "full",
+   "dep": 100,
+   "st": "active",
+   "min": 1010000,
+   "max": 1010000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "city-isfahan": [
+  {
+   "id": "isfahan-spa",
+   "name": "مرکز اسپا و سلامت فیروزه",
+   "cat": "health",
+   "km": 1.4,
+   "r": 4.9,
+   "n": 132,
+   "pay": "full",
+   "dep": 100,
+   "st": "active",
+   "min": 1350000,
+   "max": 1350000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  },
+  {
+   "id": "place-9",
+   "name": "سالن لیلیوم",
+   "cat": "barber",
+   "km": 1.6,
+   "r": 4,
+   "n": 68,
+   "pay": "deposit",
+   "dep": 30,
+   "st": "inactive",
+   "min": 945000,
+   "max": 945000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-21",
+   "name": "سالن زیبایی نوا",
+   "cat": "barber",
+   "km": 1.6,
+   "r": 4.3,
+   "n": 116,
+   "pay": "deposit",
+   "dep": 30,
+   "st": "active",
+   "min": 555000,
+   "max": 555000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "city-mashhad": [
+  {
+   "id": "mashhad-gym",
+   "name": "مجموعه ورزشی آفتاب",
+   "cat": "sport",
+   "km": 2.1,
+   "r": 4.7,
+   "n": 84,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 520000,
+   "max": 520000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-11",
+   "name": "سرویس خودرو البرز",
+   "cat": "car",
+   "km": 4.1,
+   "r": 4.2,
+   "n": 76,
+   "pay": "deposit",
+   "dep": 20,
+   "st": "active",
+   "min": 685000,
+   "max": 685000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-23",
+   "name": "تعمیرگاه شایان",
+   "cat": "car",
+   "km": 4.1,
+   "r": 4.5,
+   "n": 124,
+   "pay": "deposit",
+   "dep": 20,
+   "st": "active",
+   "min": 1465000,
+   "max": 1465000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "town-0": [
+  {
+   "id": "place-0",
+   "name": "مرکز ماساژ آوید",
+   "cat": "health",
+   "km": 2.3,
+   "r": 4,
+   "n": 32,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 360000,
+   "max": 360000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  },
+  {
+   "id": "place-12",
+   "name": "کلینیک افق",
+   "cat": "health",
+   "km": 2.3,
+   "r": 4.3,
+   "n": 80,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 1140000,
+   "max": 1140000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  }
+ ],
+ "town-1": [
+  {
+   "id": "place-1",
+   "name": "سالن زیبایی ماهور",
+   "cat": "barber",
+   "km": 1.6,
+   "r": 4.1,
+   "n": 36,
+   "pay": "deposit",
+   "dep": 30,
+   "st": "active",
+   "min": 815000,
+   "max": 815000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-13",
+   "name": "آرایشگاه ارکیده",
+   "cat": "barber",
+   "km": 1.6,
+   "r": 4.4,
+   "n": 84,
+   "pay": "deposit",
+   "dep": 30,
+   "st": "active",
+   "min": 425000,
+   "max": 425000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "town-2": [
+  {
+   "id": "place-2",
+   "name": "استودیو پیلاتس رها",
+   "cat": "sport",
+   "km": 1.2,
+   "r": 4.2,
+   "n": 40,
+   "pay": "full",
+   "dep": 100,
+   "st": "active",
+   "min": 1270000,
+   "max": 1270000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-14",
+   "name": "باشگاه تندر",
+   "cat": "sport",
+   "km": 1.2,
+   "r": 4.5,
+   "n": 88,
+   "pay": "full",
+   "dep": 100,
+   "st": "active",
+   "min": 880000,
+   "max": 880000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "town-3": [
+  {
+   "id": "place-3",
+   "name": "مرکز دیتیلینگ سپهر",
+   "cat": "car",
+   "km": 4.1,
+   "r": 4.3,
+   "n": 44,
+   "pay": "deposit",
+   "dep": 20,
+   "st": "active",
+   "min": 555000,
+   "max": 555000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-15",
+   "name": "کارواش الماس",
+   "cat": "car",
+   "km": 4.1,
+   "r": 4.6,
+   "n": 92,
+   "pay": "deposit",
+   "dep": 20,
+   "st": "inactive",
+   "min": 1335000,
+   "max": 1335000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "town-4": [
+  {
+   "id": "place-4",
+   "name": "کلینیک لبخند مهر",
+   "cat": "health",
+   "km": 2.3,
+   "r": 4.4,
+   "n": 48,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 1010000,
+   "max": 1010000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  },
+  {
+   "id": "place-16",
+   "name": "فیزیوتراپی پویا",
+   "cat": "health",
+   "km": 2.3,
+   "r": 4.7,
+   "n": 96,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 620000,
+   "max": 620000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  }
+ ],
+ "town-5": [
+  {
+   "id": "place-5",
+   "name": "پیرایش کاوه",
+   "cat": "barber",
+   "km": 1.6,
+   "r": 4.5,
+   "n": 52,
+   "pay": "deposit",
+   "dep": 30,
+   "st": "active",
+   "min": 1465000,
+   "max": 1465000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-17",
+   "name": "پیرایش دامون",
+   "cat": "barber",
+   "km": 1.6,
+   "r": 4.8,
+   "n": 100,
+   "pay": "deposit",
+   "dep": 30,
+   "st": "active",
+   "min": 1075000,
+   "max": 1075000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "town-6": [
+  {
+   "id": "place-6",
+   "name": "باشگاه آسمان",
+   "cat": "sport",
+   "km": 1.2,
+   "r": 4.6,
+   "n": 56,
+   "pay": "full",
+   "dep": 100,
+   "st": "active",
+   "min": 750000,
+   "max": 750000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-18",
+   "name": "استخر نیلوفر",
+   "cat": "sport",
+   "km": 1.2,
+   "r": 4,
+   "n": 104,
+   "pay": "full",
+   "dep": 100,
+   "st": "active",
+   "min": 360000,
+   "max": 360000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "town-7": [
+  {
+   "id": "place-7",
+   "name": "تعمیرگاه راد",
+   "cat": "car",
+   "km": 4.1,
+   "r": 4.7,
+   "n": 60,
+   "pay": "deposit",
+   "dep": 20,
+   "st": "active",
+   "min": 1205000,
+   "max": 1205000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  },
+  {
+   "id": "place-19",
+   "name": "اتوگالری آریا",
+   "cat": "car",
+   "km": 4.1,
+   "r": 4.1,
+   "n": 108,
+   "pay": "deposit",
+   "dep": 20,
+   "st": "active",
+   "min": 815000,
+   "max": 815000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "wifi",
+    "parking"
+   ]
+  }
+ ],
+ "city-karaj": [
+  {
+   "id": "place-8",
+   "name": "مطب تغذیه بهار",
+   "cat": "health",
+   "km": 2.3,
+   "r": 4.8,
+   "n": 64,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 490000,
+   "max": 490000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  },
+  {
+   "id": "place-20",
+   "name": "درمانگاه سینا",
+   "cat": "health",
+   "km": 2.3,
+   "r": 4.2,
+   "n": 112,
+   "pay": "none",
+   "dep": 0,
+   "st": "active",
+   "min": 1270000,
+   "max": 1270000,
+   "am": [
+    "online_booking",
+    "card_payment",
+    "refreshments",
+    "wifi"
+   ]
+  }
+ ]
+}

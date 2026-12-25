@@ -1,0 +1,28 @@
+import { chromium } from '/tmp/pw/node_modules/playwright/index.mjs';
+const b = await chromium.launch();
+const page = await b.newPage({ viewport: { width: 390, height: 844 } });
+page.on('console', m => console.log('CONSOLE', m.type(), m.text()));
+page.on('pageerror', e => console.log('PAGEERR', e.message));
+await page.goto('file:///home/user/sandbox/dist/index.html');
+await page.waitForTimeout(600);
+await page.getByRole('button', { name: 'باز کردن پنل توسعه' }).click();
+await page.getByRole('button', { name: 'مشتری', exact: true }).click();
+await page.waitForTimeout(500);
+await page.locator('nav').getByRole('button', { name: 'پروفایل', exact: true }).click();
+await page.waitForTimeout(500);
+await page.locator('main button').filter({ hasText: /^آدرس و موقعیت/ }).first().click();
+await page.waitForTimeout(400);
+const d = page.getByRole('dialog');
+console.log('dialog count', await d.count(), 'buttons', await d.locator('button').allTextContents(), 'inputs', await d.locator('input').count());
+await d.locator('input').first().fill('تهران، خیابان کریمخان، پلاک ۱۲');
+const btn = d.locator('button[type="submit"]');
+console.log('submit buttons count', await btn.count(), 'visible', await btn.isVisible());
+await btn.click();
+await page.waitForTimeout(700);
+console.log('after click dialog count', await page.getByRole('dialog').count());
+console.log('user address in localStorage', await page.evaluate(() => {
+  const db = JSON.parse(localStorage.getItem('sarvaght_db_v1'));
+  const u = db.users.find(x => x.id === db.currentUserId);
+  return [u.name, u.address];
+}));
+await b.close();

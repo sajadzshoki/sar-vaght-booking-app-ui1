@@ -1,0 +1,93 @@
+PASS light page bg neutral exact (rgb(244, 244, 246))
+PASS light no purple page gradient (none)
+PASS light surface-2 exact (rgb(236, 236, 240))
+PASS light card shadow neutral (0 1px 2px #11111a08,0 6px 18px #11111a0d)
+PASS light float shadow neutral
+PASS light muted text exact (rgb(98, 98, 110))
+PASS light home has 5 PNG category images ([112,112,112,112,112])
+PASS light Home header transparent & sticky at top ({"top":0,"pos":"sticky","glassOp":"0"})
+PASS light Home header glass blur(20px) on scroll ({"top":0,"glassOp":"1","blur":"blur(20px)","bg":"rgba(255, 255, 255, 0.84)"})
+PASS light BusinessDetail header glass blur on scroll
+PASS light Search sticky glass on scroll
+PASS light initial results line: ۵ کسب‌وکار در تهران
+PASS light filter bottom sheet opens
+PASS light sheet contains all required filter sections
+PASS light parking filter live count on apply = 3 (مشاهده ۳ کسب‌وکار)
+PASS light active filter shown as removable chip
+PASS light after parking results: ۳ کسب‌وکار در تهران
+PASS light removing chip clears filter
+PASS light car category within 2km gives 0 count on apply button
+PASS light no-results state appears for zero-result filters
+PASS light clear all from empty state restores results (۵ کسب‌وکار در تهران)
+PASS light online booking only: expected 4, got count=4 & "۴ کسب‌وکار در تهران"
+PASS light open now only: expected 4, got count=4 & "۴ کسب‌وکار در تهران"
+PASS light deposit required: expected 2, got count=2 & "۲ کسب‌وکار در تهران"
+PASS light min rating 4.8: expected 3, got count=3 & "۳ کسب‌وکار در تهران"
+PASS light distance <= 2km: expected 2, got count=2 & "۲ کسب‌وکار در تهران"
+PASS light cheapest + available today count=5
+PASS light price preset 600k-1M count = 3 (got 3)
+PASS light city filter شیراز shows 3 businesses (got 3)
+PASS light neighborhood select updates options for شیراز (همه محله‌ها/معالی‌آباد/عفیف‌آباد)
+PASS light city filter appears as removable chip
+FAIL light MyAppointments sticky glass on scroll
+PASS light Favorites uses shared sticky header
+PASS light Profile sticky glass on scroll
+PASS light all 9 profile rows present
+PASS light profile section titles present
+PASS light profile row opens نوبت‌های من screen
+PASS light profile row opens نشان‌شده‌ها screen
+PASS light نظرات من sheet opens
+PASS light address sheet saves and closes
+PASS light password saved and reflected on row
+PASS light notifications row opens notifications screen
+PASS light theme row works and changes theme to dark
+PASS light manage uses shared PageHeader
+PASS light manage sticky glass on scroll
+PASS light no page/console errors ()
+PASS dark page bg neutral exact (rgb(14, 14, 18))
+PASS dark no purple page gradient (none)
+PASS dark surface-2 exact (rgb(33, 33, 41))
+PASS dark card shadow neutral (inset 0 1px 0 #ffffff0d,0 10px 26px #0006)
+PASS dark float shadow neutral
+PASS dark muted text exact (rgb(165, 165, 178))
+PASS dark home has 5 PNG category images ([112,112,112,112,112])
+PASS dark Home header transparent & sticky at top ({"top":0,"pos":"sticky","glassOp":"0"})
+PASS dark Home header glass blur(20px) on scroll ({"top":0,"glassOp":"1","blur":"blur(20px)","bg":"rgba(23, 23, 29, 0.84)"})
+PASS dark BusinessDetail header glass blur on scroll
+PASS dark Search sticky glass on scroll
+PASS dark initial results line: ۵ کسب‌وکار در تهران
+PASS dark filter bottom sheet opens
+PASS dark sheet contains all required filter sections
+PASS dark parking filter live count on apply = 3 (مشاهده ۳ کسب‌وکار)
+PASS dark active filter shown as removable chip
+PASS dark after parking results: ۳ کسب‌وکار در تهران
+PASS dark removing chip clears filter
+PASS dark car category within 2km gives 0 count on apply button
+PASS dark no-results state appears for zero-result filters
+PASS dark clear all from empty state restores results (۵ کسب‌وکار در تهران)
+PASS dark online booking only: expected 4, got count=4 & "۴ کسب‌وکار در تهران"
+PASS dark open now only: expected 4, got count=4 & "۴ کسب‌وکار در تهران"
+PASS dark deposit required: expected 2, got count=2 & "۲ کسب‌وکار در تهران"
+PASS dark min rating 4.8: expected 3, got count=3 & "۳ کسب‌وکار در تهران"
+PASS dark distance <= 2km: expected 2, got count=2 & "۲ کسب‌وکار در تهران"
+PASS dark cheapest + available today count=5
+PASS dark price preset 600k-1M count = 3 (got 3)
+PASS dark city filter شیراز shows 3 businesses (got 3)
+PASS dark neighborhood select updates options for شیراز (همه محله‌ها/معالی‌آباد/عفیف‌آباد)
+PASS dark city filter appears as removable chip
+FAIL dark MyAppointments sticky glass on scroll
+PASS dark Favorites uses shared sticky header
+PASS dark Profile sticky glass on scroll
+PASS dark all 9 profile rows present
+PASS dark profile section titles present
+PASS dark profile row opens نوبت‌های من screen
+PASS dark profile row opens نشان‌شده‌ها screen
+PASS dark نظرات من sheet opens
+PASS dark address sheet saves and closes
+PASS dark password saved and reflected on row
+PASS dark notifications row opens notifications screen
+PASS dark theme row works and changes theme to light
+PASS dark manage uses shared PageHeader
+PASS dark manage sticky glass on scroll
+PASS dark no page/console errors ()
+SUMMARY FAILS: 2
